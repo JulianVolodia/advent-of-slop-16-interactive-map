@@ -1,29 +1,21 @@
-# My Advent of AI Slop entry
+# Interactive map: The Cat on Linden Street
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Day 16 of [Advent of AI Slop](https://advent-of-slop.quesma.com): a cartoon point-and-click game on one neighborhood
+street and the park at its end. Click things to look at them, pick up what you need, and walk through the gate to
+the park. Ada has lost her cat. Find the key, unlock the shed, climb the tree.
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+## Sources
 
-## Publishing
+- No external data, pictures, sounds or fonts. Everything is drawn in SVG in `src/main.ts`. The text falls back to the
+  system's "Comic Sans MS" or "Trebuchet MS" font when available.
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+## How it was made
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+Built with Claude (Haiku 5.5) in Claude Code, in one session, with no subagents. The scene and the game logic were
+written by hand in `src/main.ts`, and `index.html` holds the styling. The page is TypeScript and Vite with no runtime
+dependencies. Token usage was not recorded.
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
-
-## More
-
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+## Running it
 
 ```sh
 pnpm install
